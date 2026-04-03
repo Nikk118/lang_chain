@@ -1,0 +1,8 @@
+User: What is machine learning?
+AI: Machine learning is a subset of AI that allows systems to learn from data.
+
+User: Explain neural networks briefly.
+AI: Neural networks are models inspired by the human brain that learn patterns from data.
+
+User: What is overfitting?
+AI: Overfitting happens when a model learns training data too well but fails on new data.
